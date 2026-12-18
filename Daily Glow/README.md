@@ -31,7 +31,7 @@ Personal UI Design Project
 
 View Design in Figma : https://www.figma.com/proto/NSLiQNNF6mjLCVL1WZwjRE/UI-UX?node-id=20-188&t=5S6KdDaNBsg7o9Lm-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=20%3A188
 
-View Figma Source File : https://www.figma.com/design/NSLiQNNF6mjLCVL1WZwjRE/UI-UX?node-id=20-188&t=5S6KdDaNBsg7o9Lm-1
+View Figma Source File : https://www.figma.com/design/NSLiQNNF6mjLCVL1WZwjRE/UI-UX?node-id=20-188&t=5S6KdDaNBsg7o9Lm-4
 ## Designer
 
 Reyhaneh Gerami
